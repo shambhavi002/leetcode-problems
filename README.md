@@ -18,6 +18,7 @@
 | [0027-remove-element](https://github.com/shambhavi002/leetcode-problems/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/shambhavi002/leetcode-problems/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/shambhavi002/leetcode-problems/tree/master/0037-sudoku-solver) |
+| [0045-jump-game-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/shambhavi002/leetcode-problems/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0047-permutations-ii) |
 | [0063-unique-paths-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0063-unique-paths-ii) |
@@ -111,6 +112,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/shambhavi002/leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/shambhavi002/leetcode-problems/tree/master/0032-longest-valid-parentheses) |
+| [0045-jump-game-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0045-jump-game-ii) |
 | [0063-unique-paths-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/shambhavi002/leetcode-problems/tree/master/0072-edit-distance) |
@@ -133,6 +135,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/shambhavi002/leetcode-problems/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0045-jump-game-ii) |
 | [0179-largest-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0179-largest-number) |
 ## Backtracking
 |  |
