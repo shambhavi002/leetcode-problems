@@ -21,6 +21,7 @@
 | [0045-jump-game-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/shambhavi002/leetcode-problems/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0047-permutations-ii) |
+| [0056-merge-intervals](https://github.com/shambhavi002/leetcode-problems/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/shambhavi002/leetcode-problems/tree/master/0066-plus-one) |
@@ -105,6 +106,7 @@
 | ------- |
 | [0018-4sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0047-permutations-ii) |
+| [0056-merge-intervals](https://github.com/shambhavi002/leetcode-problems/tree/master/0056-merge-intervals) |
 | [0164-maximum-gap](https://github.com/shambhavi002/leetcode-problems/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0179-largest-number) |
 ## Dynamic Programming
@@ -295,4 +297,8 @@
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0126-word-ladder-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/shambhavi002/leetcode-problems/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
