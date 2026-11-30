@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/shambhavi002/leetcode-problems/tree/master/0007-reverse-integer) |
+| [0062-unique-paths](https://github.com/shambhavi002/leetcode-problems/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/shambhavi002/leetcode-problems/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/shambhavi002/leetcode-problems/tree/master/0067-add-binary) |
 | [0204-count-primes](https://github.com/shambhavi002/leetcode-problems/tree/master/0204-count-primes) |
@@ -116,6 +117,7 @@
 | [0022-generate-parentheses](https://github.com/shambhavi002/leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/shambhavi002/leetcode-problems/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0045-jump-game-ii) |
+| [0062-unique-paths](https://github.com/shambhavi002/leetcode-problems/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/shambhavi002/leetcode-problems/tree/master/0072-edit-distance) |
@@ -302,4 +304,8 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/shambhavi002/leetcode-problems/tree/master/0056-merge-intervals) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/shambhavi002/leetcode-problems/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
