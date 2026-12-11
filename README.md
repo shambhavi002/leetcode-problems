@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/shambhavi002/leetcode-problems/tree/master/0007-reverse-integer) |
+| [0060-permutation-sequence](https://github.com/shambhavi002/leetcode-problems/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/shambhavi002/leetcode-problems/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/shambhavi002/leetcode-problems/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/shambhavi002/leetcode-problems/tree/master/0067-add-binary) |
@@ -267,6 +268,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0060-permutation-sequence](https://github.com/shambhavi002/leetcode-problems/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/shambhavi002/leetcode-problems/tree/master/0143-reorder-list) |
 ## Enumeration
 |  |
