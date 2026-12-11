@@ -129,6 +129,7 @@
 | [0064-minimum-path-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/shambhavi002/leetcode-problems/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/shambhavi002/leetcode-problems/tree/master/0091-decode-ways) |
+| [0095-unique-binary-search-trees-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0119-pascals-triangle-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0119-pascals-triangle-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/shambhavi002/leetcode-problems/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0139-word-break](https://github.com/shambhavi002/leetcode-problems/tree/master/0139-word-break) |
@@ -160,6 +161,7 @@
 | [0047-permutations-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/shambhavi002/leetcode-problems/tree/master/0077-combinations) |
 | [0090-subsets-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0090-subsets-ii) |
+| [0095-unique-binary-search-trees-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0126-word-ladder-ii) |
 ## String Matching
@@ -205,6 +207,7 @@
 ## Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0098-validate-binary-search-tree](https://github.com/shambhavi002/leetcode-problems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/shambhavi002/leetcode-problems/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shambhavi002/leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -220,10 +223,12 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0098-validate-binary-search-tree](https://github.com/shambhavi002/leetcode-problems/tree/master/0098-validate-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0098-validate-binary-search-tree](https://github.com/shambhavi002/leetcode-problems/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/shambhavi002/leetcode-problems/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shambhavi002/leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
