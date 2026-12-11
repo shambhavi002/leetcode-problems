@@ -20,6 +20,7 @@
 | [0027-remove-element](https://github.com/shambhavi002/leetcode-problems/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/shambhavi002/leetcode-problems/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/shambhavi002/leetcode-problems/tree/master/0037-sudoku-solver) |
+| [0041-first-missing-positive](https://github.com/shambhavi002/leetcode-problems/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/shambhavi002/leetcode-problems/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0047-permutations-ii) |
@@ -49,6 +50,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/shambhavi002/leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/shambhavi002/leetcode-problems/tree/master/0037-sudoku-solver) |
+| [0041-first-missing-positive](https://github.com/shambhavi002/leetcode-problems/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/shambhavi002/leetcode-problems/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shambhavi002/leetcode-problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0126-word-ladder-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0126-word-ladder-ii) |
