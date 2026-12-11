@@ -59,6 +59,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shambhavi002/leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0008-string-to-integer-atoi](https://github.com/shambhavi002/leetcode-problems/tree/master/0008-string-to-integer-atoi) |
+| [0010-regular-expression-matching](https://github.com/shambhavi002/leetcode-problems/tree/master/0010-regular-expression-matching) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/shambhavi002/leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shambhavi002/leetcode-problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -115,6 +116,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/shambhavi002/leetcode-problems/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/shambhavi002/leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/shambhavi002/leetcode-problems/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0045-jump-game-ii) |
@@ -268,6 +270,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/shambhavi002/leetcode-problems/tree/master/0010-regular-expression-matching) |
 | [0060-permutation-sequence](https://github.com/shambhavi002/leetcode-problems/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/shambhavi002/leetcode-problems/tree/master/0143-reorder-list) |
 ## Enumeration
