@@ -61,6 +61,7 @@
 | [0126-word-ladder-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0126-word-ladder-ii) |
 | [0139-word-break](https://github.com/shambhavi002/leetcode-problems/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/shambhavi002/leetcode-problems/tree/master/0146-lru-cache) |
 | [2295-replace-elements-in-an-array](https://github.com/shambhavi002/leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
@@ -218,6 +219,7 @@
 | [0092-reverse-linked-list-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0092-reverse-linked-list-ii) |
 | [0142-linked-list-cycle-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/shambhavi002/leetcode-problems/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/shambhavi002/leetcode-problems/tree/master/0146-lru-cache) |
 ## Tree
 |  |
 | ------- |
@@ -268,6 +270,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/shambhavi002/leetcode-problems/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/shambhavi002/leetcode-problems/tree/master/0155-min-stack) |
 ## Bucket Sort
 |  |
@@ -368,4 +371,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shambhavi002/leetcode-problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/shambhavi002/leetcode-problems/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
