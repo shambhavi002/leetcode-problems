@@ -10,6 +10,7 @@
 | [0066-plus-one](https://github.com/shambhavi002/leetcode-problems/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/shambhavi002/leetcode-problems/tree/master/0067-add-binary) |
 | [0204-count-primes](https://github.com/shambhavi002/leetcode-problems/tree/master/0204-count-primes) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shambhavi002/leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -44,6 +45,7 @@
 | [0179-largest-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0179-largest-number) |
 | [0204-count-primes](https://github.com/shambhavi002/leetcode-problems/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shambhavi002/leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -121,6 +123,7 @@
 | [0056-merge-intervals](https://github.com/shambhavi002/leetcode-problems/tree/master/0056-merge-intervals) |
 | [0164-maximum-gap](https://github.com/shambhavi002/leetcode-problems/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0179-largest-number) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shambhavi002/leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -159,6 +162,7 @@
 | [0044-wildcard-matching](https://github.com/shambhavi002/leetcode-problems/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0045-jump-game-ii) |
 | [0179-largest-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0179-largest-number) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shambhavi002/leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
