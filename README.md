@@ -45,6 +45,7 @@
 | [0179-largest-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0179-largest-number) |
 | [0204-count-primes](https://github.com/shambhavi002/leetcode-problems/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
+| [2295-replace-elements-in-an-array](https://github.com/shambhavi002/leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shambhavi002/leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
@@ -60,6 +61,7 @@
 | [0126-word-ladder-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0126-word-ladder-ii) |
 | [0139-word-break](https://github.com/shambhavi002/leetcode-problems/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0142-linked-list-cycle-ii) |
+| [2295-replace-elements-in-an-array](https://github.com/shambhavi002/leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -335,6 +337,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/shambhavi002/leetcode-problems/tree/master/0067-add-binary) |
+| [2295-replace-elements-in-an-array](https://github.com/shambhavi002/leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 ## Bidirectional Search
 |  |
 | ------- |
