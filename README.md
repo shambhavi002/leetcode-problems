@@ -45,6 +45,7 @@
 | [0179-largest-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0179-largest-number) |
 | [0204-count-primes](https://github.com/shambhavi002/leetcode-problems/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0212-word-search-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0212-word-search-ii) |
 | [2295-replace-elements-in-an-array](https://github.com/shambhavi002/leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shambhavi002/leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -85,6 +86,7 @@
 | [0139-word-break](https://github.com/shambhavi002/leetcode-problems/tree/master/0139-word-break) |
 | [0165-compare-version-numbers](https://github.com/shambhavi002/leetcode-problems/tree/master/0165-compare-version-numbers) |
 | [0179-largest-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0179-largest-number) |
+| [0212-word-search-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0212-word-search-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -181,6 +183,7 @@
 | [0095-unique-binary-search-trees-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0126-word-ladder-ii) |
+| [0212-word-search-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0212-word-search-ii) |
 ## String Matching
 |  |
 | ------- |
@@ -204,6 +207,7 @@
 | [0063-unique-paths-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/shambhavi002/leetcode-problems/tree/master/0073-set-matrix-zeroes) |
+| [0212-word-search-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0212-word-search-ii) |
 ## Algorithm X
 |  |
 | ------- |
@@ -300,6 +304,7 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/shambhavi002/leetcode-problems/tree/master/0139-word-break) |
+| [0212-word-search-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0212-word-search-ii) |
 ## Memoization
 |  |
 | ------- |
