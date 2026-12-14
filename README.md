@@ -29,6 +29,7 @@
 | [0063-unique-paths-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/shambhavi002/leetcode-problems/tree/master/0066-plus-one) |
+| [0068-text-justification](https://github.com/shambhavi002/leetcode-problems/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/shambhavi002/leetcode-problems/tree/master/0073-set-matrix-zeroes) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0090-subsets-ii) |
@@ -79,6 +80,7 @@
 | [0044-wildcard-matching](https://github.com/shambhavi002/leetcode-problems/tree/master/0044-wildcard-matching) |
 | [0058-length-of-last-word](https://github.com/shambhavi002/leetcode-problems/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/shambhavi002/leetcode-problems/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/shambhavi002/leetcode-problems/tree/master/0068-text-justification) |
 | [0072-edit-distance](https://github.com/shambhavi002/leetcode-problems/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/shambhavi002/leetcode-problems/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/shambhavi002/leetcode-problems/tree/master/0097-interleaving-string) |
@@ -358,6 +360,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/shambhavi002/leetcode-problems/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/shambhavi002/leetcode-problems/tree/master/0068-text-justification) |
 | [2295-replace-elements-in-an-array](https://github.com/shambhavi002/leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 ## Bidirectional Search
 |  |
