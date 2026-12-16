@@ -117,6 +117,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/shambhavi002/leetcode-problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shambhavi002/leetcode-problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shambhavi002/leetcode-problems/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0191-number-of-1-bits](https://github.com/shambhavi002/leetcode-problems/tree/master/0191-number-of-1-bits) |
 ## Two Pointers
 |  |
 | ------- |
@@ -326,6 +327,7 @@
 | [0067-add-binary](https://github.com/shambhavi002/leetcode-problems/tree/master/0067-add-binary) |
 | [0090-subsets-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0136-single-number) |
+| [0191-number-of-1-bits](https://github.com/shambhavi002/leetcode-problems/tree/master/0191-number-of-1-bits) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
