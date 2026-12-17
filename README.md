@@ -52,6 +52,7 @@
 | [0212-word-search-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0212-word-search-ii) |
 | [0213-house-robber-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/shambhavi002/leetcode-problems/tree/master/0221-maximal-square) |
+| [0229-majority-element-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0229-majority-element-ii) |
 | [2295-replace-elements-in-an-array](https://github.com/shambhavi002/leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shambhavi002/leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -71,6 +72,7 @@
 | [0139-word-break](https://github.com/shambhavi002/leetcode-problems/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/shambhavi002/leetcode-problems/tree/master/0146-lru-cache) |
+| [0229-majority-element-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0229-majority-element-ii) |
 | [2295-replace-elements-in-an-array](https://github.com/shambhavi002/leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
@@ -144,6 +146,7 @@
 | [0056-merge-intervals](https://github.com/shambhavi002/leetcode-problems/tree/master/0056-merge-intervals) |
 | [0164-maximum-gap](https://github.com/shambhavi002/leetcode-problems/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0179-largest-number) |
+| [0229-majority-element-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0229-majority-element-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shambhavi002/leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -433,4 +436,12 @@
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/shambhavi002/leetcode-problems/tree/master/0085-maximal-rectangle) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
