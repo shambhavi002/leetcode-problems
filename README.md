@@ -50,6 +50,7 @@
 | [0204-count-primes](https://github.com/shambhavi002/leetcode-problems/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0212-word-search-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0212-word-search-ii) |
+| [0213-house-robber-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0213-house-robber-ii) |
 | [2295-replace-elements-in-an-array](https://github.com/shambhavi002/leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shambhavi002/leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -167,6 +168,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/shambhavi002/leetcode-problems/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/shambhavi002/leetcode-problems/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0213-house-robber-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0213-house-robber-ii) |
 ## Stack
 |  |
 | ------- |
