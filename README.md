@@ -53,6 +53,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0212-word-search-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0212-word-search-ii) |
 | [0213-house-robber-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0213-house-robber-ii) |
+| [0220-contains-duplicate-iii](https://github.com/shambhavi002/leetcode-problems/tree/master/0220-contains-duplicate-iii) |
 | [0221-maximal-square](https://github.com/shambhavi002/leetcode-problems/tree/master/0221-maximal-square) |
 | [0229-majority-element-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0229-majority-element-ii) |
 | [2295-replace-elements-in-an-array](https://github.com/shambhavi002/leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
@@ -112,6 +113,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/shambhavi002/leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/shambhavi002/leetcode-problems/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0220-contains-duplicate-iii](https://github.com/shambhavi002/leetcode-problems/tree/master/0220-contains-duplicate-iii) |
 ## Binary Search
 |  |
 | ------- |
@@ -151,6 +153,7 @@
 | [0056-merge-intervals](https://github.com/shambhavi002/leetcode-problems/tree/master/0056-merge-intervals) |
 | [0164-maximum-gap](https://github.com/shambhavi002/leetcode-problems/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/shambhavi002/leetcode-problems/tree/master/0179-largest-number) |
+| [0220-contains-duplicate-iii](https://github.com/shambhavi002/leetcode-problems/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0229-majority-element-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shambhavi002/leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
@@ -337,6 +340,7 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/shambhavi002/leetcode-problems/tree/master/0164-maximum-gap) |
+| [0220-contains-duplicate-iii](https://github.com/shambhavi002/leetcode-problems/tree/master/0220-contains-duplicate-iii) |
 ## Radix Sort
 |  |
 | ------- |
@@ -457,4 +461,8 @@
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0229-majority-element-ii) |
+## Ordered Set
+|  |
+| ------- |
+| [0220-contains-duplicate-iii](https://github.com/shambhavi002/leetcode-problems/tree/master/0220-contains-duplicate-iii) |
 <!---LeetCode Topics End-->
