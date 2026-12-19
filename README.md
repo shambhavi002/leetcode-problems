@@ -284,6 +284,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/shambhavi002/leetcode-problems/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/shambhavi002/leetcode-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -297,6 +298,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0133-clone-graph](https://github.com/shambhavi002/leetcode-problems/tree/master/0133-clone-graph) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/shambhavi002/leetcode-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shambhavi002/leetcode-problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Binary Search Tree
 |  |
@@ -304,6 +306,7 @@
 | [0095-unique-binary-search-trees-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0098-validate-binary-search-tree](https://github.com/shambhavi002/leetcode-problems/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/shambhavi002/leetcode-problems/tree/master/0099-recover-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/shambhavi002/leetcode-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Binary Tree
 |  |
 | ------- |
@@ -320,6 +323,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/shambhavi002/leetcode-problems/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/shambhavi002/leetcode-problems/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/shambhavi002/leetcode-problems/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/shambhavi002/leetcode-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
